@@ -1,0 +1,123 @@
+.calculator-body {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 1150px;
+    border-radius: 8px;
+    margin: 50px auto;
+    background-color: #4f4d4d;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    width: 95%;
+}
+
+form {
+    width: 100%;
+    margin: 50px auto;
+    background-color: rgba(105, 181, 222, 0.76);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.calculation {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 50px auto;
+    background-color: #949494;
+    padding: 0 25px 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.components-input {
+    display: flex;
+    width: 100px;
+    text-align: center;
+}
+
+.input-field-label {
+    font-size: 16px;
+    font-weight: bold;
+
+}
+
+.input-field-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.input-field {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.input-field-container > div {
+    flex: 1;
+    margin-right: 10px;
+}
+
+.button-container{
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.calculation-card {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.header {
+    background: aliceblue;
+    padding: 10px 10px;
+    border-radius: 8px;
+    width: 900px;
+}
+
+.calculation-result {
+    margin-left: 20px;
+    text-align: center;
+    background: aliceblue;
+    padding: 10px 10px;
+    border-radius: 8px;
+    width: 120px;
+}
+
+.btn {
+    font-size: 16px;
+    font-weight: bold;
+    color: black;
+    background: #23d955;
+}
+
+.table_place{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.table {
+    text-align: center;
+    width: 100%;
+}
+
+td, th {
+    border: 5px solid #939292;
+}
+
+.caption_table {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
